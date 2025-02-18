@@ -1,0 +1,1 @@
+# This page is dedicated to the background of Elemental Dungeon
